@@ -81,5 +81,6 @@ public/copilot-index.json
 .env.copilot.local
 .backup/
 results/
+dist-products/
 .wrangler/
 *.secret
